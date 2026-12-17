@@ -1,1 +1,42 @@
-{"municipios": {}}
+{
+ "atualizado_em": "2026-12-17T20:02:37-03:00",
+ "municipios": {
+  "conceicao_da_barra": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-18",
+   "vezes": 1
+  },
+  "conceicao_do_castelo": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-18",
+   "vezes": 1
+  },
+  "dores_do_rio_preto": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-18",
+   "vezes": 1
+  },
+  "mantenopolis": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-18",
+   "vezes": 1
+  },
+  "mimoso_do_sul": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-18",
+   "vezes": 1
+  },
+  "vila_velha": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-18",
+   "vezes": 1
+  }
+ },
+ "versao": 1
+}

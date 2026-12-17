@@ -1,0 +1,235 @@
+versao: 1
+uf: ES
+nome: Espírito Santo
+curto: Espírito Santo
+artigo: o
+regiao_id: estado_es
+marca: PREVISÃO NO ES
+marca_falada: Previsão no ES
+handle: previsaonoes
+slogan: O tempo no Espírito Santo, do litoral ao Caparaó.
+repo: pabloramoa-dev/previsao-es
+fuso_utc: -3
+timezone: America/Sao_Paulo
+recorte:
+  lat_min: -21.4
+  lat_max: -17.8
+  lon_min: -42.1
+  lon_max: -39.5
+litoral: true
+cenario: litoral
+ticker: ES
+titulos:
+  antes_de_sair: ESPÍRITO SANTO ANTES DE SAIR
+  amanha_no_estado: AMANHÃ NO ESPÍRITO SANTO
+apresentadores:
+  bira:
+    cargo: TEMPO NO ESPÍRITO SANTO
+  bia:
+    cargo: O TEMPO DE AMANHÃ · ES
+hashtags:
+  padrao: ''
+  antes_de_sair: ''
+  chove_onde: ''
+  fim_de_semana: ''
+  vai_dar_praia: ''
+  vai_ao_jogo: ''
+  amanha_no_estado: ''
+legenda:
+  abrangencia: no Espírito Santo
+  unidade: cidade
+formatos_desligados:
+- vai_ao_jogo
+regioes:
+- rotulo: Grande Vitória
+  ids: &id001
+  - vitoria
+  - alfredo_chaves
+  - anchieta
+  - cariacica
+  - fundao
+  - guarapari
+  - piuma
+  - serra
+  - viana
+  - vila_velha
+  zonas:
+  - z_grande_vitoria
+- rotulo: Região Serrana
+  ids: &id002
+  - afonso_claudio
+  - brejetuba
+  - conceicao_do_castelo
+  - domingos_martins
+  - itarana
+  - laranja_da_terra
+  - marechal_floriano
+  - santa_leopoldina
+  - santa_maria_de_jetiba
+  - santa_teresa
+  - venda_nova_do_imigrante
+  zonas:
+  - z_regiao_serrana
+- rotulo: Litoral Norte
+  ids: &id003
+  - linhares
+  - aracruz
+  - boa_esperanca
+  - conceicao_da_barra
+  - ibiracu
+  - jaguare
+  - joao_neiva
+  - montanha
+  - mucurici
+  - pedro_canario
+  - pinheiros
+  - ponto_belo
+  - rio_bananal
+  - sooretama
+  - sao_mateus
+  zonas:
+  - z_litoral_norte
+- rotulo: Noroeste
+  ids: &id004
+  - colatina
+  - alto_rio_novo
+  - baixo_guandu
+  - barra_de_sao_francisco
+  - ecoporanga
+  - governador_lindenberg
+  - itaguacu
+  - mantenopolis
+  - marilandia
+  - nova_venecia
+  - pancas
+  - sao_domingos_do_norte
+  - sao_gabriel_da_palha
+  - sao_roque_do_canaa
+  - vila_pavao
+  - vila_valerio
+  - agua_doce_do_norte
+  - aguia_branca
+  zonas:
+  - z_noroeste
+- rotulo: Sul Capixaba
+  ids: &id005
+  - cachoeiro_de_itapemirim
+  - atilio_vivacqua
+  - castelo
+  - iconha
+  - itapemirim
+  - jeronimo_monteiro
+  - marataizes
+  - mimoso_do_sul
+  - muqui
+  - presidente_kennedy
+  - rio_novo_do_sul
+  - vargem_alta
+  zonas:
+  - z_sul_capixaba
+- rotulo: Caparaó
+  ids: &id006
+  - alegre
+  - apiaca
+  - bom_jesus_do_norte
+  - divino_de_sao_lourenco
+  - dores_do_rio_preto
+  - guacui
+  - ibatiba
+  - ibitirama
+  - irupi
+  - iuna
+  - muniz_freire
+  - sao_jose_do_calcado
+  zonas:
+  - z_caparao
+falado: {}
+preposicoes:
+  na:
+  - Grande Vitória
+  - Região Serrana
+  'no':
+  - Litoral Norte
+  - Noroeste
+  - Sul Capixaba
+  - Caparaó
+  nas: []
+  nos: []
+destaques_semana: []
+rotacao_territorial: true
+territorios:
+- nome: Grande Vitória
+  ids: *id001
+  regioes_imediatas:
+  - 320001
+  atencao_editorial: Chuvas intensas, alagamentos, enxurradas, deslizamentos e ventos;
+    ressaca no litoral.
+- nome: Região Serrana
+  ids: *id002
+  regioes_imediatas:
+  - 320002
+  atencao_editorial: Chuvas intensas, alagamentos, enxurradas, deslizamentos e ventos;
+    ressaca no litoral.
+- nome: Litoral Norte
+  ids: *id003
+  regioes_imediatas:
+  - 320003
+  - 320004
+  atencao_editorial: Chuvas intensas, alagamentos, enxurradas, deslizamentos e ventos;
+    ressaca no litoral.
+- nome: Noroeste
+  ids: *id004
+  regioes_imediatas:
+  - 320005
+  - 320006
+  atencao_editorial: Chuvas intensas, alagamentos, enxurradas, deslizamentos e ventos;
+    ressaca no litoral.
+- nome: Sul Capixaba
+  ids: *id005
+  regioes_imediatas:
+  - 320007
+  atencao_editorial: Chuvas intensas, alagamentos, enxurradas, deslizamentos e ventos;
+    ressaca no litoral.
+- nome: Caparaó
+  ids: *id006
+  regioes_imediatas:
+  - 320008
+  atencao_editorial: Chuvas intensas, alagamentos, enxurradas, deslizamentos e ventos;
+    ressaca no litoral.
+regioes_editoriais:
+- nome: Grande Vitória
+  territorios:
+  - Grande Vitória
+- nome: Região Serrana
+  territorios:
+  - Região Serrana
+- nome: Litoral Norte
+  territorios:
+  - Litoral Norte
+- nome: Noroeste
+  territorios:
+  - Noroeste
+- nome: Sul Capixaba
+  territorios:
+  - Sul Capixaba
+- nome: Caparaó
+  territorios:
+  - Caparaó
+quadro_por_turno:
+  manha:
+  - Grande Vitória
+  - Região Serrana
+  - Litoral Norte
+  - Noroeste
+  - Sul Capixaba
+  - Caparaó
+  noite:
+  - Grande Vitória
+  - Região Serrana
+  - Litoral Norte
+  - Noroeste
+  - Sul Capixaba
+  - Caparaó
+rodizio_persistente: true
+destaques: {}
+duracao_max_s: 120

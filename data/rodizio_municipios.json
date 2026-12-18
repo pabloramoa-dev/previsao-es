@@ -1,6 +1,12 @@
 {
- "atualizado_em": "2026-12-17T20:02:37-03:00",
+ "atualizado_em": "2026-12-18T09:33:49-03:00",
  "municipios": {
+  "alegre": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-18",
+   "vezes": 1
+  },
   "conceicao_da_barra": {
    "origem": "reel",
    "turno": "noite",
@@ -19,6 +25,12 @@
    "ultima": "2026-12-18",
    "vezes": 1
   },
+  "itaguacu": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-18",
+   "vezes": 1
+  },
   "mantenopolis": {
    "origem": "reel",
    "turno": "noite",
@@ -31,9 +43,33 @@
    "ultima": "2026-12-18",
    "vezes": 1
   },
+  "presidente_kennedy": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-18",
+   "vezes": 1
+  },
+  "sao_mateus": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-18",
+   "vezes": 1
+  },
+  "venda_nova_do_imigrante": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-18",
+   "vezes": 1
+  },
   "vila_velha": {
    "origem": "reel",
    "turno": "noite",
+   "ultima": "2026-12-18",
+   "vezes": 1
+  },
+  "vitoria": {
+   "origem": "reel",
+   "turno": "manha",
    "ultima": "2026-12-18",
    "vezes": 1
   }

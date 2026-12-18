@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-18T09:33:49-03:00",
+ "atualizado_em": "2026-12-18T18:00:51-03:00",
  "municipios": {
   "alegre": {
    "origem": "reel",
@@ -31,6 +31,18 @@
    "ultima": "2026-12-18",
    "vezes": 1
   },
+  "itarana": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-19",
+   "vezes": 1
+  },
+  "joao_neiva": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-19",
+   "vezes": 1
+  },
   "mantenopolis": {
    "origem": "reel",
    "turno": "noite",
@@ -43,16 +55,40 @@
    "ultima": "2026-12-18",
    "vezes": 1
   },
+  "muniz_freire": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-19",
+   "vezes": 1
+  },
   "presidente_kennedy": {
    "origem": "reel",
    "turno": "manha",
    "ultima": "2026-12-18",
    "vezes": 1
   },
+  "rio_novo_do_sul": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-19",
+   "vezes": 1
+  },
   "sao_mateus": {
    "origem": "reel",
    "turno": "manha",
    "ultima": "2026-12-18",
+   "vezes": 1
+  },
+  "sao_roque_do_canaa": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-19",
+   "vezes": 1
+  },
+  "serra": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-19",
    "vezes": 1
   },
   "venda_nova_do_imigrante": {

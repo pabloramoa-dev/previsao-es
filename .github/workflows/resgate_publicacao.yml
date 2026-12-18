@@ -5,11 +5,20 @@ name: Resgate de publicação
 # se a Meta não confirmar. Mesma chave geral dos Reels: sem
 # AUTOMATION_ENABLED=true (como no próprio modelo), não faz nada.
 on:
+  # Ao corrigir o resgate, conferir imediatamente o turno vigente.
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/resgate_publicacao.yml'
+      - 'scripts/resgate_publicacao.py'
   workflow_dispatch:
   # Disparo externo (cron-job.org): POST /dispatches {"event_type":"resgate"}.
   repository_dispatch:
     types: [resgate]
   schedule:
+    - cron: '10 9 * * *'   # 06:10 America/Sao_Paulo
+    - cron: '10 10 * * *'  # 07:10 America/Sao_Paulo
+    - cron: '10 11 * * *'  # 08:10 America/Sao_Paulo
     - cron: '40 12 * * *'  # 09:40 America/Sao_Paulo
     - cron: '40 13 * * *'  # 10:40 America/Sao_Paulo
     - cron: '10 21 * * *'  # 18:10 America/Sao_Paulo

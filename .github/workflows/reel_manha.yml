@@ -36,7 +36,6 @@ name: Reel da manhã
 
 on:
   schedule:
-    - cron: "25 8 * * *"    # preparar às 05h25 BRT para publicar às 06h
     - cron: "0 9 * * *"     # reserva às 06h BRT
     - cron: "25 9 * * *"   # gerado: reserva 1 (ALVO+25 em UTC)
     - cron: "25 10 * * *"   # gerado: reserva 2 (ALVO+85 em UTC)

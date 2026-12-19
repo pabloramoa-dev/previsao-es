@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-19T06:00:53-03:00",
+ "atualizado_em": "2026-12-19T18:01:27-03:00",
  "municipios": {
   "afonso_claudio": {
    "origem": "reel",
@@ -35,6 +35,12 @@
    "origem": "reel",
    "turno": "noite",
    "ultima": "2026-12-18",
+   "vezes": 1
+  },
+  "ibatiba": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-20",
    "vezes": 1
   },
   "ibiracu": {
@@ -73,10 +79,28 @@
    "ultima": "2026-12-18",
    "vezes": 1
   },
+  "marataizes": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-20",
+   "vezes": 1
+  },
+  "marechal_floriano": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-20",
+   "vezes": 1
+  },
   "mimoso_do_sul": {
    "origem": "reel",
    "turno": "noite",
    "ultima": "2026-12-18",
+   "vezes": 1
+  },
+  "mucurici": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-20",
    "vezes": 1
   },
   "muniz_freire": {
@@ -125,6 +149,18 @@
    "origem": "reel",
    "turno": "manha",
    "ultima": "2026-12-18",
+   "vezes": 1
+  },
+  "viana": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-20",
+   "vezes": 1
+  },
+  "vila_pavao": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-20",
    "vezes": 1
   },
   "vila_valerio": {

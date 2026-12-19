@@ -1,10 +1,22 @@
 {
- "atualizado_em": "2026-12-18T18:00:51-03:00",
+ "atualizado_em": "2026-12-19T06:00:53-03:00",
  "municipios": {
+  "afonso_claudio": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-19",
+   "vezes": 1
+  },
   "alegre": {
    "origem": "reel",
    "turno": "manha",
    "ultima": "2026-12-18",
+   "vezes": 1
+  },
+  "cariacica": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-19",
    "vezes": 1
   },
   "conceicao_da_barra": {
@@ -25,6 +37,12 @@
    "ultima": "2026-12-18",
    "vezes": 1
   },
+  "ibiracu": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-19",
+   "vezes": 1
+  },
   "itaguacu": {
    "origem": "reel",
    "turno": "manha",
@@ -34,6 +52,12 @@
   "itarana": {
    "origem": "reel",
    "turno": "noite",
+   "ultima": "2026-12-19",
+   "vezes": 1
+  },
+  "iuna": {
+   "origem": "reel",
+   "turno": "manha",
    "ultima": "2026-12-19",
    "vezes": 1
   },
@@ -58,6 +82,12 @@
   "muniz_freire": {
    "origem": "reel",
    "turno": "noite",
+   "ultima": "2026-12-19",
+   "vezes": 1
+  },
+  "muqui": {
+   "origem": "reel",
+   "turno": "manha",
    "ultima": "2026-12-19",
    "vezes": 1
   },
@@ -95,6 +125,12 @@
    "origem": "reel",
    "turno": "manha",
    "ultima": "2026-12-18",
+   "vezes": 1
+  },
+  "vila_valerio": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-19",
    "vezes": 1
   },
   "vila_velha": {

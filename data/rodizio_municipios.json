@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-19T18:01:27-03:00",
+ "atualizado_em": "2026-12-20T06:00:44-03:00",
  "municipios": {
   "afonso_claudio": {
    "origem": "reel",
@@ -11,6 +11,12 @@
    "origem": "reel",
    "turno": "manha",
    "ultima": "2026-12-18",
+   "vezes": 1
+  },
+  "aracruz": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-20",
    "vezes": 1
   },
   "cariacica": {
@@ -31,10 +37,28 @@
    "ultima": "2026-12-18",
    "vezes": 1
   },
+  "domingos_martins": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-20",
+   "vezes": 1
+  },
   "dores_do_rio_preto": {
    "origem": "reel",
    "turno": "noite",
    "ultima": "2026-12-18",
+   "vezes": 1
+  },
+  "fundao": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-20",
+   "vezes": 1
+  },
+  "governador_lindenberg": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-20",
    "vezes": 1
   },
   "ibatiba": {
@@ -47,6 +71,18 @@
    "origem": "reel",
    "turno": "manha",
    "ultima": "2026-12-19",
+   "vezes": 1
+  },
+  "ibitirama": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-20",
+   "vezes": 1
+  },
+  "iconha": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-20",
    "vezes": 1
   },
   "itaguacu": {

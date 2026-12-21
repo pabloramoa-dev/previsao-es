@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-20T18:00:50-03:00",
+ "atualizado_em": "2026-12-21T06:00:48-03:00",
  "municipios": {
   "afonso_claudio": {
    "origem": "reel",
@@ -31,10 +31,28 @@
    "ultima": "2026-12-20",
    "vezes": 1
   },
+  "brejetuba": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-21",
+   "vezes": 1
+  },
+  "cachoeiro_de_itapemirim": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-21",
+   "vezes": 1
+  },
   "cariacica": {
    "origem": "reel",
    "turno": "manha",
    "ultima": "2026-12-19",
+   "vezes": 1
+  },
+  "colatina": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-21",
    "vezes": 1
   },
   "conceicao_da_barra": {
@@ -73,6 +91,12 @@
    "ultima": "2026-12-20",
    "vezes": 1
   },
+  "guarapari": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-21",
+   "vezes": 1
+  },
   "ibatiba": {
    "origem": "reel",
    "turno": "noite",
@@ -95,6 +119,12 @@
    "origem": "reel",
    "turno": "manha",
    "ultima": "2026-12-20",
+   "vezes": 1
+  },
+  "irupi": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-21",
    "vezes": 1
   },
   "itaguacu": {
@@ -173,6 +203,12 @@
    "origem": "reel",
    "turno": "manha",
    "ultima": "2026-12-19",
+   "vezes": 1
+  },
+  "pedro_canario": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-21",
    "vezes": 1
   },
   "presidente_kennedy": {

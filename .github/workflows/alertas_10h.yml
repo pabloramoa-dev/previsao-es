@@ -73,11 +73,26 @@ jobs:
           sudo apt-get update -q
           sudo apt-get install -y -q ffmpeg espeak-ng
           pip install -r requirements/test.txt -r requirements/comunicado.txt
+      # Modelo principal: 3D com Bia e Bira e a capa própria dos alertas (motor único
+      # no previsao-modelo). Se falhar, o vídeo normal abaixo entra de reserva.
+      # Desligar sem editar: variável ALERTA_3D=nao.
+      - name: Alerta em 3D com capa de alerta
+        id: alerta3d
+        if: steps.consulta.outputs.publicar == 'true'
+        continue-on-error: true
+        uses: pabloramoa-dev/previsao-modelo/.github/actions/alerta-3d@main
+        with:
+          roteiro: output/plantao_es/roteiro.yaml
+          video: output/plantao_es/REEL.mp4
+          capa: output/plantao_es/CAPA.jpg
+          cenario: litoral
+          ligado: ${{ vars.ALERTA_3D || 'sim' }}
+          consulta: output/plantao_es/consulta.json
       - name: Preparar HyperFrames
-        if: steps.consulta.outputs.publicar == 'true'
+        if: steps.consulta.outputs.publicar == 'true' && steps.alerta3d.outputs.usado != '3d'
         uses: ./.github/actions/setup-hyperframes
-      - name: Gerar vídeo com Bia e Bira
-        if: steps.consulta.outputs.publicar == 'true'
+      - name: Vídeo normal (reserva)
+        if: steps.consulta.outputs.publicar == 'true' && steps.alerta3d.outputs.usado != '3d'
         env:
           QA_DUR_MAX: "120"
         run: |
@@ -116,7 +131,10 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           CLOUDINARY_URL: ${{ secrets.CLOUDINARY_URL }}
-        run: python -m scripts.hospedar_midia
+        run: |
+          cp output/plantao_es/REEL.mp4 output/REEL.mp4   # hospedar_midia lê a pasta output/
+          cp output/plantao_es/CAPA.jpg output/CAPA.jpg
+          python -m scripts.hospedar_midia
       - name: Publicar Reel
         id: publicar
         if: steps.janela.outputs.liberada == 'true'
@@ -127,7 +145,9 @@ jobs:
           EXPECTED_IG_USERNAME: ${{ vars.EXPECTED_IG_USERNAME }}
           IG_CONNECTED_AT: ${{ vars.IG_CONNECTED_AT }}
           IG_LIBERACAO_ANTECIPADA: ${{ vars.IG_LIBERACAO_ANTECIPADA }}
+          PREVISAO_CAPA_URL: ${{ steps.media.outputs.capa }}
         run: |
+          export PREVISAO_CAPA_MS=$(cat output/plantao_es/capa_ms.txt 2>/dev/null || echo 0)
           python -m src.previsao.publish.cli --video-url "${{ steps.media.outputs.url }}" \
             --caption-file output/plantao_es/LEGENDA.txt --publish | tee output/plantao_es/publicacao.log
       - name: Story do mesmo vídeo

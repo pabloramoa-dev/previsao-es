@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-22T06:01:40-03:00",
+ "atualizado_em": "2026-12-22T18:00:57-03:00",
  "municipios": {
   "afonso_claudio": {
    "origem": "reel",
@@ -29,6 +29,12 @@
    "origem": "reel",
    "turno": "noite",
    "ultima": "2026-12-21",
+   "vezes": 1
+  },
+  "apiaca": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-23",
    "vezes": 1
   },
   "aracruz": {
@@ -175,10 +181,22 @@
    "ultima": "2026-12-19",
    "vezes": 1
   },
+  "jeronimo_monteiro": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-23",
+   "vezes": 1
+  },
   "joao_neiva": {
    "origem": "reel",
    "turno": "noite",
    "ultima": "2026-12-19",
+   "vezes": 1
+  },
+  "laranja_da_terra": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-23",
    "vezes": 1
   },
   "linhares": {
@@ -241,6 +259,12 @@
    "ultima": "2026-12-19",
    "vezes": 1
   },
+  "nova_venecia": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-23",
+   "vezes": 1
+  },
   "pancas": {
    "origem": "reel",
    "turno": "noite",
@@ -257,6 +281,12 @@
    "origem": "reel",
    "turno": "manha",
    "ultima": "2026-12-22",
+   "vezes": 1
+  },
+  "ponto_belo": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-23",
    "vezes": 1
   },
   "presidente_kennedy": {
@@ -357,9 +387,9 @@
   },
   "vitoria": {
    "origem": "reel",
-   "turno": "manha",
-   "ultima": "2026-12-18",
-   "vezes": 1
+   "turno": "noite",
+   "ultima": "2026-12-23",
+   "vezes": 2
   }
  },
  "versao": 1

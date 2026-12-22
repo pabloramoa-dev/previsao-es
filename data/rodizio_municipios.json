@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-21T18:01:14-03:00",
+ "atualizado_em": "2026-12-22T06:01:40-03:00",
  "municipios": {
   "afonso_claudio": {
    "origem": "reel",
@@ -61,6 +61,12 @@
    "ultima": "2026-12-19",
    "vezes": 1
   },
+  "castelo": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-22",
+   "vezes": 1
+  },
   "colatina": {
    "origem": "reel",
    "turno": "manha",
@@ -77,6 +83,12 @@
    "origem": "reel",
    "turno": "noite",
    "ultima": "2026-12-18",
+   "vezes": 1
+  },
+  "divino_de_sao_lourenco": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-22",
    "vezes": 1
   },
   "domingos_martins": {
@@ -193,10 +205,22 @@
    "ultima": "2026-12-20",
    "vezes": 1
   },
+  "marilandia": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-22",
+   "vezes": 1
+  },
   "mimoso_do_sul": {
    "origem": "reel",
    "turno": "noite",
    "ultima": "2026-12-18",
+   "vezes": 1
+  },
+  "montanha": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-22",
    "vezes": 1
   },
   "mucurici": {
@@ -229,6 +253,12 @@
    "ultima": "2026-12-21",
    "vezes": 1
   },
+  "piuma": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-22",
+   "vezes": 1
+  },
   "presidente_kennedy": {
    "origem": "reel",
    "turno": "manha",
@@ -239,6 +269,12 @@
    "origem": "reel",
    "turno": "noite",
    "ultima": "2026-12-19",
+   "vezes": 1
+  },
+  "santa_leopoldina": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-22",
    "vezes": 1
   },
   "santa_maria_de_jetiba": {

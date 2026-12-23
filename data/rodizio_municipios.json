@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-22T18:00:57-03:00",
+ "atualizado_em": "2026-12-23T06:01:12-03:00",
  "municipios": {
   "afonso_claudio": {
    "origem": "reel",
@@ -41,6 +41,12 @@
    "origem": "reel",
    "turno": "manha",
    "ultima": "2026-12-20",
+   "vezes": 1
+  },
+  "atilio_vivacqua": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-23",
    "vezes": 1
   },
   "bom_jesus_do_norte": {
@@ -87,9 +93,9 @@
   },
   "conceicao_do_castelo": {
    "origem": "reel",
-   "turno": "noite",
-   "ultima": "2026-12-18",
-   "vezes": 1
+   "turno": "manha",
+   "ultima": "2026-12-23",
+   "vezes": 2
   },
   "divino_de_sao_lourenco": {
    "origem": "reel",
@@ -119,6 +125,12 @@
    "origem": "reel",
    "turno": "manha",
    "ultima": "2026-12-20",
+   "vezes": 1
+  },
+  "guacui": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-23",
    "vezes": 1
   },
   "guarapari": {
@@ -295,6 +307,12 @@
    "ultima": "2026-12-18",
    "vezes": 1
   },
+  "rio_bananal": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-23",
+   "vezes": 1
+  },
   "rio_novo_do_sul": {
    "origem": "reel",
    "turno": "noite",
@@ -317,6 +335,12 @@
    "origem": "reel",
    "turno": "noite",
    "ultima": "2026-12-22",
+   "vezes": 1
+  },
+  "sao_gabriel_da_palha": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-23",
    "vezes": 1
   },
   "sao_jose_do_calcado": {
@@ -381,9 +405,9 @@
   },
   "vila_velha": {
    "origem": "reel",
-   "turno": "noite",
-   "ultima": "2026-12-18",
-   "vezes": 1
+   "turno": "manha",
+   "ultima": "2026-12-23",
+   "vezes": 2
   },
   "vitoria": {
    "origem": "reel",

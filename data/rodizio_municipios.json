@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-23T06:01:12-03:00",
+ "atualizado_em": "2026-12-23T18:00:50-03:00",
  "municipios": {
   "afonso_claudio": {
    "origem": "reel",
@@ -15,9 +15,9 @@
   },
   "alegre": {
    "origem": "reel",
-   "turno": "manha",
-   "ultima": "2026-12-18",
-   "vezes": 1
+   "turno": "noite",
+   "ultima": "2026-12-24",
+   "vezes": 2
   },
   "alfredo_chaves": {
    "origem": "reel",
@@ -49,6 +49,18 @@
    "ultima": "2026-12-23",
    "vezes": 1
   },
+  "baixo_guandu": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-24",
+   "vezes": 1
+  },
+  "boa_esperanca": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-24",
+   "vezes": 1
+  },
   "bom_jesus_do_norte": {
    "origem": "reel",
    "turno": "noite",
@@ -69,9 +81,9 @@
   },
   "cariacica": {
    "origem": "reel",
-   "turno": "manha",
-   "ultima": "2026-12-19",
-   "vezes": 1
+   "turno": "noite",
+   "ultima": "2026-12-24",
+   "vezes": 2
   },
   "castelo": {
    "origem": "reel",
@@ -303,9 +315,9 @@
   },
   "presidente_kennedy": {
    "origem": "reel",
-   "turno": "manha",
-   "ultima": "2026-12-18",
-   "vezes": 1
+   "turno": "noite",
+   "ultima": "2026-12-24",
+   "vezes": 2
   },
   "rio_bananal": {
    "origem": "reel",
@@ -381,9 +393,9 @@
   },
   "venda_nova_do_imigrante": {
    "origem": "reel",
-   "turno": "manha",
-   "ultima": "2026-12-18",
-   "vezes": 1
+   "turno": "noite",
+   "ultima": "2026-12-24",
+   "vezes": 2
   },
   "viana": {
    "origem": "reel",

@@ -1,11 +1,11 @@
 {
- "atualizado_em": "2026-12-24T06:01:21-03:00",
+ "atualizado_em": "2026-12-24T18:01:13-03:00",
  "municipios": {
   "afonso_claudio": {
    "origem": "reel",
-   "turno": "manha",
-   "ultima": "2026-12-19",
-   "vezes": 1
+   "turno": "noite",
+   "ultima": "2026-12-25",
+   "vezes": 2
   },
   "aguia_branca": {
    "origem": "reel",
@@ -135,9 +135,9 @@
   },
   "fundao": {
    "origem": "reel",
-   "turno": "manha",
-   "ultima": "2026-12-20",
-   "vezes": 1
+   "turno": "noite",
+   "ultima": "2026-12-25",
+   "vezes": 2
   },
   "governador_lindenberg": {
    "origem": "reel",
@@ -207,8 +207,14 @@
   },
   "iuna": {
    "origem": "reel",
-   "turno": "manha",
-   "ultima": "2026-12-19",
+   "turno": "noite",
+   "ultima": "2026-12-25",
+   "vezes": 2
+  },
+  "jaguare": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-25",
    "vezes": 1
   },
   "jeronimo_monteiro": {
@@ -285,9 +291,9 @@
   },
   "muqui": {
    "origem": "reel",
-   "turno": "manha",
-   "ultima": "2026-12-19",
-   "vezes": 1
+   "turno": "noite",
+   "ultima": "2026-12-25",
+   "vezes": 2
   },
   "nova_venecia": {
    "origem": "reel",
@@ -359,6 +365,12 @@
    "origem": "reel",
    "turno": "noite",
    "ultima": "2026-12-22",
+   "vezes": 1
+  },
+  "sao_domingos_do_norte": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-25",
    "vezes": 1
   },
   "sao_gabriel_da_palha": {

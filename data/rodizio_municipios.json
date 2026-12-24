@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-23T18:00:50-03:00",
+ "atualizado_em": "2026-12-24T06:01:21-03:00",
  "municipios": {
   "afonso_claudio": {
    "origem": "reel",
@@ -123,8 +123,14 @@
   },
   "dores_do_rio_preto": {
    "origem": "reel",
-   "turno": "noite",
-   "ultima": "2026-12-18",
+   "turno": "manha",
+   "ultima": "2026-12-24",
+   "vezes": 2
+  },
+  "ecoporanga": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-24",
    "vezes": 1
   },
   "fundao": {
@@ -195,9 +201,9 @@
   },
   "itarana": {
    "origem": "reel",
-   "turno": "noite",
-   "ultima": "2026-12-19",
-   "vezes": 1
+   "turno": "manha",
+   "ultima": "2026-12-24",
+   "vezes": 2
   },
   "iuna": {
    "origem": "reel",
@@ -255,9 +261,9 @@
   },
   "mimoso_do_sul": {
    "origem": "reel",
-   "turno": "noite",
-   "ultima": "2026-12-18",
-   "vezes": 1
+   "turno": "manha",
+   "ultima": "2026-12-24",
+   "vezes": 2
   },
   "montanha": {
    "origem": "reel",
@@ -299,6 +305,12 @@
    "origem": "reel",
    "turno": "manha",
    "ultima": "2026-12-21",
+   "vezes": 1
+  },
+  "pinheiros": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-24",
    "vezes": 1
   },
   "piuma": {
@@ -375,9 +387,9 @@
   },
   "serra": {
    "origem": "reel",
-   "turno": "noite",
-   "ultima": "2026-12-19",
-   "vezes": 1
+   "turno": "manha",
+   "ultima": "2026-12-24",
+   "vezes": 2
   },
   "sooretama": {
    "origem": "reel",

@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-25T06:01:42-03:00",
+ "atualizado_em": "2026-12-25T18:01:28-03:00",
  "municipios": {
   "afonso_claudio": {
    "origem": "reel",
@@ -34,8 +34,8 @@
   "anchieta": {
    "origem": "reel",
    "turno": "noite",
-   "ultima": "2026-12-21",
-   "vezes": 1
+   "ultima": "2026-12-26",
+   "vezes": 2
   },
   "apiaca": {
    "origem": "reel",
@@ -59,6 +59,12 @@
    "origem": "reel",
    "turno": "noite",
    "ultima": "2026-12-24",
+   "vezes": 1
+  },
+  "barra_de_sao_francisco": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-26",
    "vezes": 1
   },
   "boa_esperanca": {
@@ -123,9 +129,9 @@
   },
   "domingos_martins": {
    "origem": "reel",
-   "turno": "manha",
-   "ultima": "2026-12-20",
-   "vezes": 1
+   "turno": "noite",
+   "ultima": "2026-12-26",
+   "vezes": 2
   },
   "dores_do_rio_preto": {
    "origem": "reel",
@@ -177,9 +183,9 @@
   },
   "ibitirama": {
    "origem": "reel",
-   "turno": "manha",
-   "ultima": "2026-12-20",
-   "vezes": 1
+   "turno": "noite",
+   "ultima": "2026-12-26",
+   "vezes": 2
   },
   "iconha": {
    "origem": "reel",
@@ -256,8 +262,8 @@
   "marataizes": {
    "origem": "reel",
    "turno": "noite",
-   "ultima": "2026-12-20",
-   "vezes": 1
+   "ultima": "2026-12-26",
+   "vezes": 2
   },
   "marechal_floriano": {
    "origem": "reel",
@@ -393,9 +399,9 @@
   },
   "sao_mateus": {
    "origem": "reel",
-   "turno": "manha",
-   "ultima": "2026-12-18",
-   "vezes": 1
+   "turno": "noite",
+   "ultima": "2026-12-26",
+   "vezes": 2
   },
   "sao_roque_do_canaa": {
    "origem": "reel",

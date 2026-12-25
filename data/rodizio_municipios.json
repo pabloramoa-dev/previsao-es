@@ -1,11 +1,17 @@
 {
- "atualizado_em": "2026-12-24T18:01:13-03:00",
+ "atualizado_em": "2026-12-25T06:01:42-03:00",
  "municipios": {
   "afonso_claudio": {
    "origem": "reel",
    "turno": "noite",
    "ultima": "2026-12-25",
    "vezes": 2
+  },
+  "agua_doce_do_norte": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-25",
+   "vezes": 1
   },
   "aguia_branca": {
    "origem": "reel",
@@ -99,9 +105,9 @@
   },
   "conceicao_da_barra": {
    "origem": "reel",
-   "turno": "noite",
-   "ultima": "2026-12-18",
-   "vezes": 1
+   "turno": "manha",
+   "ultima": "2026-12-25",
+   "vezes": 2
   },
   "conceicao_do_castelo": {
    "origem": "reel",
@@ -255,9 +261,9 @@
   },
   "marechal_floriano": {
    "origem": "reel",
-   "turno": "noite",
-   "ultima": "2026-12-20",
-   "vezes": 1
+   "turno": "manha",
+   "ultima": "2026-12-25",
+   "vezes": 2
   },
   "marilandia": {
    "origem": "reel",
@@ -285,9 +291,9 @@
   },
   "muniz_freire": {
    "origem": "reel",
-   "turno": "noite",
-   "ultima": "2026-12-19",
-   "vezes": 1
+   "turno": "manha",
+   "ultima": "2026-12-25",
+   "vezes": 2
   },
   "muqui": {
    "origem": "reel",
@@ -345,9 +351,9 @@
   },
   "rio_novo_do_sul": {
    "origem": "reel",
-   "turno": "noite",
-   "ultima": "2026-12-19",
-   "vezes": 1
+   "turno": "manha",
+   "ultima": "2026-12-25",
+   "vezes": 2
   },
   "santa_leopoldina": {
    "origem": "reel",
@@ -423,9 +429,9 @@
   },
   "viana": {
    "origem": "reel",
-   "turno": "noite",
-   "ultima": "2026-12-20",
-   "vezes": 1
+   "turno": "manha",
+   "ultima": "2026-12-25",
+   "vezes": 2
   },
   "vila_pavao": {
    "origem": "reel",

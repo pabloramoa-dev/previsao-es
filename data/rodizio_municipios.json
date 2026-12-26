@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-25T18:01:28-03:00",
+ "atualizado_em": "2026-12-26T06:01:05-03:00",
  "municipios": {
   "afonso_claudio": {
    "origem": "reel",
@@ -29,6 +29,12 @@
    "origem": "reel",
    "turno": "noite",
    "ultima": "2026-12-22",
+   "vezes": 1
+  },
+  "alto_rio_novo": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-26",
    "vezes": 1
   },
   "anchieta": {
@@ -166,14 +172,14 @@
   "guarapari": {
    "origem": "reel",
    "turno": "manha",
-   "ultima": "2026-12-21",
-   "vezes": 1
+   "ultima": "2026-12-26",
+   "vezes": 2
   },
   "ibatiba": {
    "origem": "reel",
-   "turno": "noite",
-   "ultima": "2026-12-20",
-   "vezes": 1
+   "turno": "manha",
+   "ultima": "2026-12-26",
+   "vezes": 2
   },
   "ibiracu": {
    "origem": "reel",
@@ -190,8 +196,8 @@
   "iconha": {
    "origem": "reel",
    "turno": "manha",
-   "ultima": "2026-12-20",
-   "vezes": 1
+   "ultima": "2026-12-26",
+   "vezes": 2
   },
   "irupi": {
    "origem": "reel",
@@ -237,9 +243,9 @@
   },
   "joao_neiva": {
    "origem": "reel",
-   "turno": "noite",
-   "ultima": "2026-12-19",
-   "vezes": 1
+   "turno": "manha",
+   "ultima": "2026-12-26",
+   "vezes": 2
   },
   "laranja_da_terra": {
    "origem": "reel",
@@ -369,9 +375,9 @@
   },
   "santa_maria_de_jetiba": {
    "origem": "reel",
-   "turno": "noite",
-   "ultima": "2026-12-21",
-   "vezes": 1
+   "turno": "manha",
+   "ultima": "2026-12-26",
+   "vezes": 2
   },
   "santa_teresa": {
    "origem": "reel",

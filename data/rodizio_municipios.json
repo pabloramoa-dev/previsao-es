@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-26T06:01:05-03:00",
+ "atualizado_em": "2026-12-26T18:00:55-03:00",
  "municipios": {
   "afonso_claudio": {
    "origem": "reel",
@@ -87,15 +87,15 @@
   },
   "brejetuba": {
    "origem": "reel",
-   "turno": "manha",
-   "ultima": "2026-12-21",
-   "vezes": 1
+   "turno": "noite",
+   "ultima": "2026-12-27",
+   "vezes": 2
   },
   "cachoeiro_de_itapemirim": {
    "origem": "reel",
-   "turno": "manha",
-   "ultima": "2026-12-21",
-   "vezes": 1
+   "turno": "noite",
+   "ultima": "2026-12-27",
+   "vezes": 2
   },
   "cariacica": {
    "origem": "reel",
@@ -183,9 +183,9 @@
   },
   "ibiracu": {
    "origem": "reel",
-   "turno": "manha",
-   "ultima": "2026-12-19",
-   "vezes": 1
+   "turno": "noite",
+   "ultima": "2026-12-27",
+   "vezes": 2
   },
   "ibitirama": {
    "origem": "reel",
@@ -201,15 +201,15 @@
   },
   "irupi": {
    "origem": "reel",
-   "turno": "manha",
-   "ultima": "2026-12-21",
-   "vezes": 1
+   "turno": "noite",
+   "ultima": "2026-12-27",
+   "vezes": 2
   },
   "itaguacu": {
    "origem": "reel",
-   "turno": "manha",
-   "ultima": "2026-12-18",
-   "vezes": 1
+   "turno": "noite",
+   "ultima": "2026-12-27",
+   "vezes": 2
   },
   "itapemirim": {
    "origem": "reel",
@@ -339,9 +339,9 @@
   },
   "piuma": {
    "origem": "reel",
-   "turno": "manha",
-   "ultima": "2026-12-22",
-   "vezes": 1
+   "turno": "noite",
+   "ultima": "2026-12-27",
+   "vezes": 2
   },
   "ponto_belo": {
    "origem": "reel",

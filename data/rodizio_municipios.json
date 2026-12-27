@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-27T06:00:57-03:00",
+ "atualizado_em": "2026-12-27T18:01:01-03:00",
  "municipios": {
   "afonso_claudio": {
    "origem": "reel",
@@ -82,8 +82,8 @@
   "bom_jesus_do_norte": {
    "origem": "reel",
    "turno": "noite",
-   "ultima": "2026-12-22",
-   "vezes": 1
+   "ultima": "2026-12-28",
+   "vezes": 2
   },
   "brejetuba": {
    "origem": "reel",
@@ -298,8 +298,8 @@
   "mucurici": {
    "origem": "reel",
    "turno": "noite",
-   "ultima": "2026-12-20",
-   "vezes": 1
+   "ultima": "2026-12-28",
+   "vezes": 2
   },
   "muniz_freire": {
    "origem": "reel",
@@ -382,8 +382,8 @@
   "santa_teresa": {
    "origem": "reel",
    "turno": "noite",
-   "ultima": "2026-12-22",
-   "vezes": 1
+   "ultima": "2026-12-28",
+   "vezes": 2
   },
   "sao_domingos_do_norte": {
    "origem": "reel",
@@ -412,8 +412,8 @@
   "sao_roque_do_canaa": {
    "origem": "reel",
    "turno": "noite",
-   "ultima": "2026-12-19",
-   "vezes": 1
+   "ultima": "2026-12-28",
+   "vezes": 2
   },
   "serra": {
    "origem": "reel",
@@ -430,8 +430,8 @@
   "vargem_alta": {
    "origem": "reel",
    "turno": "noite",
-   "ultima": "2026-12-22",
-   "vezes": 1
+   "ultima": "2026-12-28",
+   "vezes": 2
   },
   "venda_nova_do_imigrante": {
    "origem": "reel",
@@ -466,8 +466,8 @@
   "vitoria": {
    "origem": "reel",
    "turno": "noite",
-   "ultima": "2026-12-23",
-   "vezes": 2
+   "ultima": "2026-12-28",
+   "vezes": 3
   }
  },
  "versao": 1

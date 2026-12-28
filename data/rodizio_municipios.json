@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-27T18:01:01-03:00",
+ "atualizado_em": "2026-12-28T06:01:37-03:00",
  "municipios": {
   "afonso_claudio": {
    "origem": "reel",
@@ -106,8 +106,8 @@
   "castelo": {
    "origem": "reel",
    "turno": "manha",
-   "ultima": "2026-12-22",
-   "vezes": 1
+   "ultima": "2026-12-28",
+   "vezes": 2
   },
   "colatina": {
    "origem": "reel",
@@ -124,14 +124,14 @@
   "conceicao_do_castelo": {
    "origem": "reel",
    "turno": "manha",
-   "ultima": "2026-12-23",
-   "vezes": 2
+   "ultima": "2026-12-28",
+   "vezes": 3
   },
   "divino_de_sao_lourenco": {
    "origem": "reel",
    "turno": "manha",
-   "ultima": "2026-12-22",
-   "vezes": 1
+   "ultima": "2026-12-28",
+   "vezes": 2
   },
   "domingos_martins": {
    "origem": "reel",
@@ -328,8 +328,8 @@
   "pedro_canario": {
    "origem": "reel",
    "turno": "manha",
-   "ultima": "2026-12-21",
-   "vezes": 1
+   "ultima": "2026-12-28",
+   "vezes": 2
   },
   "pinheiros": {
    "origem": "reel",
@@ -454,14 +454,14 @@
   "vila_valerio": {
    "origem": "reel",
    "turno": "manha",
-   "ultima": "2026-12-19",
-   "vezes": 1
+   "ultima": "2026-12-28",
+   "vezes": 2
   },
   "vila_velha": {
    "origem": "reel",
    "turno": "manha",
-   "ultima": "2026-12-23",
-   "vezes": 2
+   "ultima": "2026-12-28",
+   "vezes": 3
   },
   "vitoria": {
    "origem": "reel",

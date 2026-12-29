@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-29T06:00:49-03:00",
+ "atualizado_em": "2026-12-29T18:11:11-03:00",
  "municipios": {
   "afonso_claudio": {
    "origem": "reel",
@@ -111,9 +111,9 @@
   },
   "colatina": {
    "origem": "reel",
-   "turno": "manha",
-   "ultima": "2026-12-21",
-   "vezes": 1
+   "turno": "noite",
+   "ultima": "2026-12-30",
+   "vezes": 2
   },
   "conceicao_da_barra": {
    "origem": "reel",
@@ -141,9 +141,9 @@
   },
   "dores_do_rio_preto": {
    "origem": "reel",
-   "turno": "manha",
-   "ultima": "2026-12-24",
-   "vezes": 2
+   "turno": "noite",
+   "ultima": "2026-12-30",
+   "vezes": 3
   },
   "ecoporanga": {
    "origem": "reel",
@@ -154,8 +154,8 @@
   "fundao": {
    "origem": "reel",
    "turno": "noite",
-   "ultima": "2026-12-25",
-   "vezes": 2
+   "ultima": "2026-12-30",
+   "vezes": 3
   },
   "governador_lindenberg": {
    "origem": "reel",
@@ -219,9 +219,9 @@
   },
   "itarana": {
    "origem": "reel",
-   "turno": "manha",
-   "ultima": "2026-12-24",
-   "vezes": 2
+   "turno": "noite",
+   "ultima": "2026-12-30",
+   "vezes": 3
   },
   "iuna": {
    "origem": "reel",
@@ -352,8 +352,8 @@
   "presidente_kennedy": {
    "origem": "reel",
    "turno": "noite",
-   "ultima": "2026-12-24",
-   "vezes": 2
+   "ultima": "2026-12-30",
+   "vezes": 3
   },
   "rio_bananal": {
    "origem": "reel",
@@ -424,8 +424,8 @@
   "sooretama": {
    "origem": "reel",
    "turno": "noite",
-   "ultima": "2026-12-22",
-   "vezes": 1
+   "ultima": "2026-12-30",
+   "vezes": 2
   },
   "vargem_alta": {
    "origem": "reel",

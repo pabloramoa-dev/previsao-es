@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-28T18:09:16-03:00",
+ "atualizado_em": "2026-12-29T06:00:49-03:00",
  "municipios": {
   "afonso_claudio": {
    "origem": "reel",
@@ -45,9 +45,9 @@
   },
   "apiaca": {
    "origem": "reel",
-   "turno": "noite",
-   "ultima": "2026-12-23",
-   "vezes": 1
+   "turno": "manha",
+   "ultima": "2026-12-29",
+   "vezes": 2
   },
   "aracruz": {
    "origem": "reel",
@@ -58,8 +58,8 @@
   "atilio_vivacqua": {
    "origem": "reel",
    "turno": "manha",
-   "ultima": "2026-12-23",
-   "vezes": 1
+   "ultima": "2026-12-29",
+   "vezes": 2
   },
   "baixo_guandu": {
    "origem": "reel",
@@ -99,9 +99,9 @@
   },
   "cariacica": {
    "origem": "reel",
-   "turno": "noite",
-   "ultima": "2026-12-24",
-   "vezes": 2
+   "turno": "manha",
+   "ultima": "2026-12-29",
+   "vezes": 3
   },
   "castelo": {
    "origem": "reel",
@@ -160,8 +160,8 @@
   "governador_lindenberg": {
    "origem": "reel",
    "turno": "manha",
-   "ultima": "2026-12-20",
-   "vezes": 1
+   "ultima": "2026-12-29",
+   "vezes": 2
   },
   "guacui": {
    "origem": "reel",
@@ -292,8 +292,8 @@
   "montanha": {
    "origem": "reel",
    "turno": "manha",
-   "ultima": "2026-12-22",
-   "vezes": 1
+   "ultima": "2026-12-29",
+   "vezes": 2
   },
   "mucurici": {
    "origem": "reel",
@@ -435,9 +435,9 @@
   },
   "venda_nova_do_imigrante": {
    "origem": "reel",
-   "turno": "noite",
-   "ultima": "2026-12-24",
-   "vezes": 2
+   "turno": "manha",
+   "ultima": "2026-12-29",
+   "vezes": 3
   },
   "viana": {
    "origem": "reel",

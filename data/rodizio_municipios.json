@@ -1,11 +1,11 @@
 {
- "atualizado_em": "2026-12-30T06:00:53-03:00",
+ "atualizado_em": "2026-12-30T18:01:54-03:00",
  "municipios": {
   "afonso_claudio": {
    "origem": "reel",
    "turno": "noite",
-   "ultima": "2026-12-25",
-   "vezes": 2
+   "ultima": "2026-12-31",
+   "vezes": 3
   },
   "agua_doce_do_norte": {
    "origem": "reel",
@@ -40,8 +40,8 @@
   "anchieta": {
    "origem": "reel",
    "turno": "noite",
-   "ultima": "2026-12-26",
-   "vezes": 2
+   "ultima": "2026-12-31",
+   "vezes": 3
   },
   "apiaca": {
    "origem": "reel",
@@ -226,8 +226,8 @@
   "iuna": {
    "origem": "reel",
    "turno": "noite",
-   "ultima": "2026-12-25",
-   "vezes": 2
+   "ultima": "2026-12-31",
+   "vezes": 3
   },
   "jaguare": {
    "origem": "reel",
@@ -310,8 +310,8 @@
   "muqui": {
    "origem": "reel",
    "turno": "noite",
-   "ultima": "2026-12-25",
-   "vezes": 2
+   "ultima": "2026-12-31",
+   "vezes": 3
   },
   "nova_venecia": {
    "origem": "reel",
@@ -322,8 +322,8 @@
   "pancas": {
    "origem": "reel",
    "turno": "noite",
-   "ultima": "2026-12-22",
-   "vezes": 1
+   "ultima": "2026-12-31",
+   "vezes": 2
   },
   "pedro_canario": {
    "origem": "reel",
@@ -346,8 +346,8 @@
   "ponto_belo": {
    "origem": "reel",
    "turno": "noite",
-   "ultima": "2026-12-23",
-   "vezes": 1
+   "ultima": "2026-12-31",
+   "vezes": 2
   },
   "presidente_kennedy": {
    "origem": "reel",

@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-29T18:11:11-03:00",
+ "atualizado_em": "2026-12-30T06:00:53-03:00",
  "municipios": {
   "afonso_claudio": {
    "origem": "reel",
@@ -15,15 +15,15 @@
   },
   "aguia_branca": {
    "origem": "reel",
-   "turno": "noite",
-   "ultima": "2026-12-21",
-   "vezes": 1
+   "turno": "manha",
+   "ultima": "2026-12-30",
+   "vezes": 2
   },
   "alegre": {
    "origem": "reel",
-   "turno": "noite",
-   "ultima": "2026-12-24",
-   "vezes": 2
+   "turno": "manha",
+   "ultima": "2026-12-30",
+   "vezes": 3
   },
   "alfredo_chaves": {
    "origem": "reel",
@@ -274,8 +274,8 @@
   "marechal_floriano": {
    "origem": "reel",
    "turno": "manha",
-   "ultima": "2026-12-25",
-   "vezes": 2
+   "ultima": "2026-12-30",
+   "vezes": 3
   },
   "marilandia": {
    "origem": "reel",
@@ -286,8 +286,8 @@
   "mimoso_do_sul": {
    "origem": "reel",
    "turno": "manha",
-   "ultima": "2026-12-24",
-   "vezes": 2
+   "ultima": "2026-12-30",
+   "vezes": 3
   },
   "montanha": {
    "origem": "reel",
@@ -358,8 +358,8 @@
   "rio_bananal": {
    "origem": "reel",
    "turno": "manha",
-   "ultima": "2026-12-23",
-   "vezes": 1
+   "ultima": "2026-12-30",
+   "vezes": 2
   },
   "rio_novo_do_sul": {
    "origem": "reel",
@@ -442,8 +442,8 @@
   "viana": {
    "origem": "reel",
    "turno": "manha",
-   "ultima": "2026-12-25",
-   "vezes": 2
+   "ultima": "2026-12-30",
+   "vezes": 3
   },
   "vila_pavao": {
    "origem": "reel",

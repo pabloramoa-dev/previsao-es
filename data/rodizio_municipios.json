@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-30T18:01:54-03:00",
+ "atualizado_em": "2026-12-31T06:01:30-03:00",
  "municipios": {
   "afonso_claudio": {
    "origem": "reel",
@@ -75,9 +75,9 @@
   },
   "boa_esperanca": {
    "origem": "reel",
-   "turno": "noite",
-   "ultima": "2026-12-24",
-   "vezes": 1
+   "turno": "manha",
+   "ultima": "2026-12-31",
+   "vezes": 2
   },
   "bom_jesus_do_norte": {
    "origem": "reel",
@@ -172,8 +172,8 @@
   "guarapari": {
    "origem": "reel",
    "turno": "manha",
-   "ultima": "2026-12-26",
-   "vezes": 2
+   "ultima": "2026-12-31",
+   "vezes": 3
   },
   "ibatiba": {
    "origem": "reel",
@@ -280,8 +280,8 @@
   "marilandia": {
    "origem": "reel",
    "turno": "manha",
-   "ultima": "2026-12-22",
-   "vezes": 1
+   "ultima": "2026-12-31",
+   "vezes": 2
   },
   "mimoso_do_sul": {
    "origem": "reel",
@@ -304,8 +304,8 @@
   "muniz_freire": {
    "origem": "reel",
    "turno": "manha",
-   "ultima": "2026-12-25",
-   "vezes": 2
+   "ultima": "2026-12-31",
+   "vezes": 3
   },
   "muqui": {
    "origem": "reel",
@@ -364,8 +364,8 @@
   "rio_novo_do_sul": {
    "origem": "reel",
    "turno": "manha",
-   "ultima": "2026-12-25",
-   "vezes": 2
+   "ultima": "2026-12-31",
+   "vezes": 3
   },
   "santa_leopoldina": {
    "origem": "reel",
@@ -376,8 +376,8 @@
   "santa_maria_de_jetiba": {
    "origem": "reel",
    "turno": "manha",
-   "ultima": "2026-12-26",
-   "vezes": 2
+   "ultima": "2026-12-31",
+   "vezes": 3
   },
   "santa_teresa": {
    "origem": "reel",

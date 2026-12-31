@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-31T06:01:30-03:00",
+ "atualizado_em": "2026-12-31T18:00:59-03:00",
  "municipios": {
   "afonso_claudio": {
    "origem": "reel",
@@ -136,8 +136,8 @@
   "domingos_martins": {
    "origem": "reel",
    "turno": "noite",
-   "ultima": "2026-12-26",
-   "vezes": 2
+   "ultima": "2027-01-01",
+   "vezes": 3
   },
   "dores_do_rio_preto": {
    "origem": "reel",
@@ -190,8 +190,8 @@
   "ibitirama": {
    "origem": "reel",
    "turno": "noite",
-   "ultima": "2026-12-26",
-   "vezes": 2
+   "ultima": "2027-01-01",
+   "vezes": 3
   },
   "iconha": {
    "origem": "reel",
@@ -268,8 +268,8 @@
   "marataizes": {
    "origem": "reel",
    "turno": "noite",
-   "ultima": "2026-12-26",
-   "vezes": 2
+   "ultima": "2027-01-01",
+   "vezes": 3
   },
   "marechal_floriano": {
    "origem": "reel",
@@ -316,8 +316,8 @@
   "nova_venecia": {
    "origem": "reel",
    "turno": "noite",
-   "ultima": "2026-12-23",
-   "vezes": 1
+   "ultima": "2027-01-01",
+   "vezes": 2
   },
   "pancas": {
    "origem": "reel",
@@ -333,15 +333,15 @@
   },
   "pinheiros": {
    "origem": "reel",
-   "turno": "manha",
-   "ultima": "2026-12-24",
-   "vezes": 1
+   "turno": "noite",
+   "ultima": "2027-01-01",
+   "vezes": 2
   },
   "piuma": {
    "origem": "reel",
    "turno": "noite",
-   "ultima": "2026-12-27",
-   "vezes": 2
+   "ultima": "2027-01-01",
+   "vezes": 3
   },
   "ponto_belo": {
    "origem": "reel",

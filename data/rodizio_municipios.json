@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-31T18:00:59-03:00",
+ "atualizado_em": "2027-01-01T06:00:49-03:00",
  "municipios": {
   "afonso_claudio": {
    "origem": "reel",
@@ -28,8 +28,8 @@
   "alfredo_chaves": {
    "origem": "reel",
    "turno": "manha",
-   "ultima": "2026-12-27",
-   "vezes": 2
+   "ultima": "2027-01-01",
+   "vezes": 3
   },
   "alto_rio_novo": {
    "origem": "reel",
@@ -178,8 +178,8 @@
   "ibatiba": {
    "origem": "reel",
    "turno": "manha",
-   "ultima": "2026-12-26",
-   "vezes": 2
+   "ultima": "2027-01-01",
+   "vezes": 3
   },
   "ibiracu": {
    "origem": "reel",
@@ -196,8 +196,8 @@
   "iconha": {
    "origem": "reel",
    "turno": "manha",
-   "ultima": "2026-12-26",
-   "vezes": 2
+   "ultima": "2027-01-01",
+   "vezes": 3
   },
   "irupi": {
    "origem": "reel",
@@ -231,9 +231,9 @@
   },
   "jaguare": {
    "origem": "reel",
-   "turno": "noite",
-   "ultima": "2026-12-25",
-   "vezes": 1
+   "turno": "manha",
+   "ultima": "2027-01-01",
+   "vezes": 2
   },
   "jeronimo_monteiro": {
    "origem": "reel",
@@ -370,8 +370,8 @@
   "santa_leopoldina": {
    "origem": "reel",
    "turno": "manha",
-   "ultima": "2026-12-27",
-   "vezes": 2
+   "ultima": "2027-01-01",
+   "vezes": 3
   },
   "santa_maria_de_jetiba": {
    "origem": "reel",
@@ -394,8 +394,8 @@
   "sao_gabriel_da_palha": {
    "origem": "reel",
    "turno": "manha",
-   "ultima": "2026-12-23",
-   "vezes": 1
+   "ultima": "2027-01-01",
+   "vezes": 2
   },
   "sao_jose_do_calcado": {
    "origem": "reel",

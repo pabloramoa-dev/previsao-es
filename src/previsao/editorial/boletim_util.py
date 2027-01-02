@@ -433,14 +433,8 @@ def batidas_util(snapshot, amanha, cidades):
                         'Vale conferir de novo antes de sair.'))
 
     # 3) calor de verdade
-    # De manhã a manchete já diz a sensação: aqui fica só o índice ultravioleta.
-    if calor_sens and not amanha and not alerta:
-        if uv is not None and uv >= 8:
-            nivel_uv = 'muito alto' if uv < 11 else 'extremo'
-            b.append(batida(f'Nos intervalos de sol, o índice ultravioleta fica {nivel_uv}.' if grupos
-                            else f'Índice ultravioleta {nivel_uv} {quando}.', 'gancho',
-                            numero=f'UV {round(uv)}', tema='calor', sub='ÍNDICE ULTRAVIOLETA · ' + quando.upper()))
-    elif calor_sens:
+    # De manhã a manchete já diz a sensação e o quadro mostra os números de cada cidade.
+    if calor_sens and (amanha or alerta):
         quentes = [(c['regiao'] if c.get('regiao') in PREP_REGIAO else c['nome']) for c in cidades
                    if c.get('sensacao', 0) >= s_max - 1]
         quentes = list(dict.fromkeys(quentes))
@@ -449,7 +443,7 @@ def batidas_util(snapshot, amanha, cidades):
         fala = f'Sensação de até {s_max} graus {onde}.'
         b.append(batida(fala, 'gancho', numero=f'{s_max}°', tema='calor',
                         sub='SENSAÇÃO TÉRMICA · ' + quando.upper(), destaque_local=True))
-    elif calor_forte:
+    elif calor_forte and not calor_sens:
         quente = max(principais, key=lambda l: l.get('max_c') or -99)
         b.append(batida(f"Calor forte: até {t_max} graus {_em(quente['name'])}.", 'gancho',
                         numero=f'{t_max}°', tema='calor', sub='MÁXIMA · ' + quando.upper(),

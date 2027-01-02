@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2027-01-01T18:01:02-03:00",
+ "atualizado_em": "2027-01-02T06:01:04-03:00",
  "municipios": {
   "afonso_claudio": {
    "origem": "reel",
@@ -63,9 +63,9 @@
   },
   "baixo_guandu": {
    "origem": "reel",
-   "turno": "noite",
-   "ultima": "2026-12-24",
-   "vezes": 1
+   "turno": "manha",
+   "ultima": "2027-01-02",
+   "vezes": 2
   },
   "barra_de_sao_francisco": {
    "origem": "reel",
@@ -201,9 +201,9 @@
   },
   "irupi": {
    "origem": "reel",
-   "turno": "noite",
-   "ultima": "2026-12-27",
-   "vezes": 2
+   "turno": "manha",
+   "ultima": "2027-01-02",
+   "vezes": 3
   },
   "itaguacu": {
    "origem": "reel",
@@ -214,8 +214,8 @@
   "itapemirim": {
    "origem": "reel",
    "turno": "manha",
-   "ultima": "2026-12-27",
-   "vezes": 2
+   "ultima": "2027-01-02",
+   "vezes": 3
   },
   "itarana": {
    "origem": "reel",
@@ -381,9 +381,9 @@
   },
   "santa_teresa": {
    "origem": "reel",
-   "turno": "noite",
-   "ultima": "2026-12-28",
-   "vezes": 2
+   "turno": "manha",
+   "ultima": "2027-01-02",
+   "vezes": 3
   },
   "sao_domingos_do_norte": {
    "origem": "reel",
@@ -405,9 +405,9 @@
   },
   "sao_mateus": {
    "origem": "reel",
-   "turno": "noite",
-   "ultima": "2026-12-26",
-   "vezes": 2
+   "turno": "manha",
+   "ultima": "2027-01-02",
+   "vezes": 3
   },
   "sao_roque_do_canaa": {
    "origem": "reel",
@@ -465,9 +465,9 @@
   },
   "vitoria": {
    "origem": "reel",
-   "turno": "noite",
-   "ultima": "2026-12-28",
-   "vezes": 3
+   "turno": "manha",
+   "ultima": "2027-01-02",
+   "vezes": 4
   }
  },
  "versao": 1
